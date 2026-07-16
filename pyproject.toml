@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cmdsmith"
-version = "0.1.0"
+version = "0.1.1"
 description = "A fast, thoughtful shell assistant: forge commands, keep control."
 readme = "README.md"
 license = "MIT"

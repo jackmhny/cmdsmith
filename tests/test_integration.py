@@ -11,6 +11,8 @@ def test_zsh_widget_has_spinner_and_both_keymaps():
     script = render("zsh")
     assert "⠋" in script
     assert "cmdsmith shell --stdin" in script
+    assert ") &!" in script
+    assert "wait $pid" not in script
     assert "bindkey -M emacs '^[o'" in script
     assert "bindkey -M viins '^[o'" in script
     subprocess.run(["zsh", "-n"], input=script, text=True, check=True)
